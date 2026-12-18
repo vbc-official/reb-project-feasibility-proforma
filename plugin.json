@@ -1,0 +1,17 @@
+{
+  "name": "reb-project-feasibility-proforma",
+  "displayName": "Lập báo cáo nghiên cứu khả thi và dòng tiền dự án bất động sản",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/reb-project-feasibility-proforma",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Lập báo cáo nghiên cứu khả thi và dòng tiền dự án bất động sản - Xây dựng mô hình tài chính (Financial Proforma) và Báo cáo nghiên cứu khả thi (FS) cho dự án | AI Skill BĐS & Đấu thầu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill reb-project-feasibility-proforma cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho reb-project-feasibility-proforma"
+  ]
+}
